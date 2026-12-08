@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T22:23:41.880417+00:00",
-  "data_referencia": "2026-12-07",
+  "updated_at": "2026-12-08T21:04:32.204608+00:00",
+  "data_referencia": "2026-12-08",
   "airport_icao": "SBCB",
   "airport_name": "SBCB",
   "airport_info": {
@@ -10,52 +10,6 @@
   },
   "source": "SIROS/ANAC",
   "source_url": "https://sas.anac.gov.br/sas/siros_api/",
-  "arrivals": [
-    {
-      "callsign": "TAM4614",
-      "numero_voo": "4614",
-      "airline_icao": "TAM",
-      "airline": "LATAM",
-      "equipamento_icao": "E295",
-      "equipamento": "Embraer E195-E2",
-      "assentos": "136",
-      "etapa": "1",
-      "tipo_operacao": "Domestico",
-      "tipo_servico": "REGULAR DE PASSAGEIROS DOMÉSTICA",
-      "origem_icao": "SBGR",
-      "destino_icao": "SBCB",
-      "partida_iso": "2026-12-07T17:50:00-03:00",
-      "chegada_iso": "2026-12-07T19:00:00-03:00",
-      "partida_brt": "17:50",
-      "chegada_brt": "19:00",
-      "status": "programado",
-      "fonte": "SIROS/ANAC",
-      "rota": "SBGR",
-      "rota_nome": "Sao Paulo / Guarulhos"
-    }
-  ],
-  "departures": [
-    {
-      "callsign": "TAM4615",
-      "numero_voo": "4615",
-      "airline_icao": "TAM",
-      "airline": "LATAM",
-      "equipamento_icao": "E295",
-      "equipamento": "Embraer E195-E2",
-      "assentos": "136",
-      "etapa": "1",
-      "tipo_operacao": "Domestico",
-      "tipo_servico": "REGULAR DE PASSAGEIROS DOMÉSTICA",
-      "origem_icao": "SBCB",
-      "destino_icao": "SBGR",
-      "partida_iso": "2026-12-07T19:40:00-03:00",
-      "chegada_iso": "2026-12-07T21:00:00-03:00",
-      "partida_brt": "19:40",
-      "chegada_brt": "21:00",
-      "status": "programado",
-      "fonte": "SIROS/ANAC",
-      "rota": "SBGR",
-      "rota_nome": "Sao Paulo / Guarulhos"
-    }
-  ]
+  "arrivals": [],
+  "departures": []
 }
