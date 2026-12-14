@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T00:48:08.163467+00:00",
-  "data_referencia": "2026-12-12",
+  "updated_at": "2026-12-14T00:24:57.613693+00:00",
+  "data_referencia": "2026-12-13",
   "airport_icao": "SBCB",
   "airport_name": "SBCB",
   "airport_info": {
@@ -12,34 +12,34 @@
   "source_url": "https://sas.anac.gov.br/sas/siros_api/",
   "arrivals": [
     {
-      "callsign": "AZU9270",
-      "numero_voo": "9270",
-      "airline_icao": "AZU",
-      "airline": "Azul",
+      "callsign": "TAM4614",
+      "numero_voo": "4614",
+      "airline_icao": "TAM",
+      "airline": "LATAM",
       "equipamento_icao": "E295",
       "equipamento": "Embraer E195-E2",
       "assentos": "136",
       "etapa": "1",
       "tipo_operacao": "Domestico",
       "tipo_servico": "REGULAR DE PASSAGEIROS DOMÉSTICA",
-      "origem_icao": "SBCF",
+      "origem_icao": "SBGR",
       "destino_icao": "SBCB",
-      "partida_iso": "2026-12-12T08:50:00-03:00",
-      "chegada_iso": "2026-12-12T10:10:00-03:00",
-      "partida_brt": "08:50",
-      "chegada_brt": "10:10",
+      "partida_iso": "2026-12-13T17:50:00-03:00",
+      "chegada_iso": "2026-12-13T19:00:00-03:00",
+      "partida_brt": "17:50",
+      "chegada_brt": "19:00",
       "status": "programado",
       "fonte": "SIROS/ANAC",
-      "rota": "SBCF",
-      "rota_nome": "Belo Horizonte / Confins"
+      "rota": "SBGR",
+      "rota_nome": "Sao Paulo / Guarulhos"
     }
   ],
   "departures": [
     {
-      "callsign": "AZU9271",
-      "numero_voo": "9271",
-      "airline_icao": "AZU",
-      "airline": "Azul",
+      "callsign": "TAM4615",
+      "numero_voo": "4615",
+      "airline_icao": "TAM",
+      "airline": "LATAM",
       "equipamento_icao": "E295",
       "equipamento": "Embraer E195-E2",
       "assentos": "136",
@@ -47,15 +47,15 @@
       "tipo_operacao": "Domestico",
       "tipo_servico": "REGULAR DE PASSAGEIROS DOMÉSTICA",
       "origem_icao": "SBCB",
-      "destino_icao": "SBCF",
-      "partida_iso": "2026-12-12T10:55:00-03:00",
-      "chegada_iso": "2026-12-12T12:10:00-03:00",
-      "partida_brt": "10:55",
-      "chegada_brt": "12:10",
+      "destino_icao": "SBGR",
+      "partida_iso": "2026-12-13T19:40:00-03:00",
+      "chegada_iso": "2026-12-13T21:00:00-03:00",
+      "partida_brt": "19:40",
+      "chegada_brt": "21:00",
       "status": "programado",
       "fonte": "SIROS/ANAC",
-      "rota": "SBCF",
-      "rota_nome": "Belo Horizonte / Confins"
+      "rota": "SBGR",
+      "rota_nome": "Sao Paulo / Guarulhos"
     }
   ]
 }
