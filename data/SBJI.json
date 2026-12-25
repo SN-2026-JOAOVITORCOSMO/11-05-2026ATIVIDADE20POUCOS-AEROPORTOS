@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T01:00:27.358766+00:00",
-  "data_referencia": "2026-12-24",
+  "updated_at": "2026-12-25T16:10:57.973735+00:00",
+  "data_referencia": "2026-12-25",
   "airport_icao": "SBJI",
   "airport_name": "SBJI",
   "airport_info": {
@@ -12,34 +12,34 @@
   "source_url": "https://sas.anac.gov.br/sas/siros_api/",
   "arrivals": [
     {
-      "callsign": "TAM4728",
-      "numero_voo": "4728",
-      "airline_icao": "TAM",
-      "airline": "LATAM",
+      "callsign": "AZU2644",
+      "numero_voo": "2644",
+      "airline_icao": "AZU",
+      "airline": "Azul",
       "equipamento_icao": "E295",
       "equipamento": "Embraer E195-E2",
       "assentos": "136",
       "etapa": "1",
       "tipo_operacao": "Domestico",
       "tipo_servico": "REGULAR DE PASSAGEIROS DOMÉSTICA",
-      "origem_icao": "SBGR",
+      "origem_icao": "SBCY",
       "destino_icao": "SBJI",
-      "partida_iso": "2026-12-24T07:00:00-03:00",
-      "chegada_iso": "2026-12-24T10:15:00-03:00",
-      "partida_brt": "07:00",
-      "chegada_brt": "10:15",
+      "partida_iso": "2026-12-25T13:05:00-03:00",
+      "chegada_iso": "2026-12-25T14:40:00-03:00",
+      "partida_brt": "13:05",
+      "chegada_brt": "14:40",
       "status": "programado",
       "fonte": "SIROS/ANAC",
-      "rota": "SBGR",
-      "rota_nome": "Sao Paulo / Guarulhos"
+      "rota": "SBCY",
+      "rota_nome": "Cuiaba"
     }
   ],
   "departures": [
     {
-      "callsign": "TAM4729",
-      "numero_voo": "4729",
-      "airline_icao": "TAM",
-      "airline": "LATAM",
+      "callsign": "AZU2645",
+      "numero_voo": "2645",
+      "airline_icao": "AZU",
+      "airline": "Azul",
       "equipamento_icao": "E295",
       "equipamento": "Embraer E195-E2",
       "assentos": "136",
@@ -47,15 +47,15 @@
       "tipo_operacao": "Domestico",
       "tipo_servico": "REGULAR DE PASSAGEIROS DOMÉSTICA",
       "origem_icao": "SBJI",
-      "destino_icao": "SBGR",
-      "partida_iso": "2026-12-24T10:55:00-03:00",
-      "chegada_iso": "2026-12-24T14:15:00-03:00",
-      "partida_brt": "10:55",
-      "chegada_brt": "14:15",
+      "destino_icao": "SBCY",
+      "partida_iso": "2026-12-25T15:25:00-03:00",
+      "chegada_iso": "2026-12-25T16:45:00-03:00",
+      "partida_brt": "15:25",
+      "chegada_brt": "16:45",
       "status": "programado",
       "fonte": "SIROS/ANAC",
-      "rota": "SBGR",
-      "rota_nome": "Sao Paulo / Guarulhos"
+      "rota": "SBCY",
+      "rota_nome": "Cuiaba"
     }
   ]
 }
